@@ -1,4 +1,4 @@
-# CargoLink Voice Note Assistant – Task 4  
+# CargoLink Voice Note Assistant 
 **Accuracy Evaluation Dashboard with WER Metric**
 
 **Intern:** Waqar Nadeem  
@@ -105,13 +105,7 @@ Examples include pickup scheduling, status updates, temperature checks, overtime
 - **pandas** – results handling
 - **GitHub** – version control
 
----
 
-## Short note on what I did and why
-
-I built a self-contained evaluation pipeline that measures the accuracy of the existing Whisper transcription module on realistic logistics voice notes.  
-
-Using gTTS guarantees we have perfect reference transcripts, which is essential for a reliable WER calculation. The results are visualised in a dedicated Streamlit tab so mentors (and future maintainers) can instantly see per-sample performance and the overall average. Everything is reproducible with a single command (`python generate_eval_dataset.py`).
 
 This evaluation step gives CargoLink confidence in the speech-to-text quality before the system is used for real driver and coordinator voice notes.
 
